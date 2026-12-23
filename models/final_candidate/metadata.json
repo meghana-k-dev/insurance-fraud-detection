@@ -1,0 +1,218 @@
+{
+  "created_at": "2026-12-21T22:15:59",
+  "data_source": "CSV file: fraud_oracle.csv",
+  "synthetic_data": false,
+  "cleaning": {
+    "rows_in": 15420,
+    "rows_without_label_dropped": 0,
+    "duplicate_rows_dropped": 0,
+    "invalid_values_set_missing": 320,
+    "rows_out": 15420,
+    "missing_values_remaining": 320,
+    "excluded_identifier_columns": [
+      "policy_number",
+      "rep_number",
+      "year"
+    ]
+  },
+  "class_distribution": {
+    "Genuine": 14497,
+    "Fraud": 923
+  },
+  "n_train": 12336,
+  "n_test": 3084,
+  "fraud_rate_train": 0.05982490272373541,
+  "fraud_rate_test": 0.05998702983138781,
+  "threshold": 0.15,
+  "threshold_source": "fixed (user-configured)",
+  "sampling_method": "random",
+  "architecture": "Complete Hybrid",
+  "component_thresholds": {
+    "rf_probability": 0.56,
+    "dt_probability": 0.77,
+    "isolation_forest_score": 0.64,
+    "kmeans_cluster_risk": 0.07
+  },
+  "n_folds_used": 5,
+  "meta_learner_coefficients": {
+    "rf_probability": 3.313769299731975,
+    "dt_probability": 2.3839623890893473,
+    "isolation_forest_score": 0.5173532456533356,
+    "kmeans_cluster_risk": -0.06995141364010259,
+    "intercept": -5.6459013028394605
+  },
+  "cv_roc_auc": {
+    "rf_probability": 0.8078659015595158,
+    "dt_probability": 0.804285361787917,
+    "isolation_forest_score": 0.49964541592303313,
+    "kmeans_cluster_risk": 0.6060159073309994,
+    "hybrid": 0.8167394995212238
+  },
+  "metrics": {
+    "hybrid": {
+      "threshold": 0.15,
+      "accuracy": 0.8722438391699092,
+      "precision": 0.2183288409703504,
+      "recall": 0.43783783783783786,
+      "f1": 0.29136690647482016,
+      "roc_auc": 0.8308643241378667,
+      "pr_auc": 0.23818711524942002,
+      "false_positive_rate": 0.10003449465332874,
+      "true_negatives": 2609,
+      "false_positives": 290,
+      "false_negatives": 104,
+      "true_positives": 81,
+      "confusion_matrix": [
+        [
+          2609,
+          290
+        ],
+        [
+          104,
+          81
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n     Genuine       0.96      0.90      0.93      2899\n       Fraud       0.22      0.44      0.29       185\n\n    accuracy                           0.87      3084\n   macro avg       0.59      0.67      0.61      3084\nweighted avg       0.92      0.87      0.89      3084\n"
+    },
+    "rf_probability": {
+      "threshold": 0.56,
+      "accuracy": 0.8005836575875487,
+      "precision": 0.17424242424242425,
+      "recall": 0.6216216216216216,
+      "f1": 0.27218934911242604,
+      "roc_auc": 0.8174971798290185,
+      "pr_auc": 0.2053132566636936,
+      "false_positive_rate": 0.18799586064160057,
+      "true_negatives": 2354,
+      "false_positives": 545,
+      "false_negatives": 70,
+      "true_positives": 115,
+      "confusion_matrix": [
+        [
+          2354,
+          545
+        ],
+        [
+          70,
+          115
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n     Genuine       0.97      0.81      0.88      2899\n       Fraud       0.17      0.62      0.27       185\n\n    accuracy                           0.80      3084\n   macro avg       0.57      0.72      0.58      3084\nweighted avg       0.92      0.80      0.85      3084\n"
+    },
+    "dt_probability": {
+      "threshold": 0.77,
+      "accuracy": 0.8761348897535668,
+      "precision": 0.20597014925373133,
+      "recall": 0.372972972972973,
+      "f1": 0.2653846153846154,
+      "roc_auc": 0.8137540437988869,
+      "pr_auc": 0.18664461385744796,
+      "false_positive_rate": 0.09175577785443256,
+      "true_negatives": 2633,
+      "false_positives": 266,
+      "false_negatives": 116,
+      "true_positives": 69,
+      "confusion_matrix": [
+        [
+          2633,
+          266
+        ],
+        [
+          116,
+          69
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n     Genuine       0.96      0.91      0.93      2899\n       Fraud       0.21      0.37      0.27       185\n\n    accuracy                           0.88      3084\n   macro avg       0.58      0.64      0.60      3084\nweighted avg       0.91      0.88      0.89      3084\n"
+    },
+    "isolation_forest_score": {
+      "threshold": 0.64,
+      "accuracy": 0.6472114137483788,
+      "precision": 0.06959008579599618,
+      "recall": 0.3945945945945946,
+      "f1": 0.11831442463533225,
+      "roc_auc": 0.5120162591014609,
+      "pr_auc": 0.06547356553884545,
+      "false_positive_rate": 0.3366678164884443,
+      "true_negatives": 1923,
+      "false_positives": 976,
+      "false_negatives": 112,
+      "true_positives": 73,
+      "confusion_matrix": [
+        [
+          1923,
+          976
+        ],
+        [
+          112,
+          73
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n     Genuine       0.94      0.66      0.78      2899\n       Fraud       0.07      0.39      0.12       185\n\n    accuracy                           0.65      3084\n   macro avg       0.51      0.53      0.45      3084\nweighted avg       0.89      0.65      0.74      3084\n"
+    },
+    "kmeans_cluster_risk": {
+      "threshold": 0.07,
+      "accuracy": 0.4393644617380026,
+      "precision": 0.0827027027027027,
+      "recall": 0.827027027027027,
+      "f1": 0.15036855036855037,
+      "roc_auc": 0.6576741280777155,
+      "pr_auc": 0.08749050194426013,
+      "false_positive_rate": 0.5853742669886167,
+      "true_negatives": 1202,
+      "false_positives": 1697,
+      "false_negatives": 32,
+      "true_positives": 153,
+      "confusion_matrix": [
+        [
+          1202,
+          1697
+        ],
+        [
+          32,
+          153
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n     Genuine       0.97      0.41      0.58      2899\n       Fraud       0.08      0.83      0.15       185\n\n    accuracy                           0.44      3084\n   macro avg       0.53      0.62      0.37      3084\nweighted avg       0.92      0.44      0.56      3084\n"
+    },
+    "majority_class_baseline": {
+      "threshold": 0.5,
+      "accuracy": 0.9400129701686122,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.05998702983138781,
+      "false_positive_rate": 0.0,
+      "true_negatives": 2899,
+      "false_positives": 0,
+      "false_negatives": 185,
+      "true_positives": 0,
+      "confusion_matrix": [
+        [
+          2899,
+          0
+        ],
+        [
+          185,
+          0
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n     Genuine       0.94      1.00      0.97      2899\n       Fraud       0.00      0.00      0.00       185\n\n    accuracy                           0.94      3084\n   macro avg       0.47      0.50      0.48      3084\nweighted avg       0.88      0.94      0.91      3084\n"
+    }
+  },
+  "settings": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "rf_trees": 300,
+    "if_trees": 200,
+    "n_clusters": 8,
+    "sampling_method": "random",
+    "threshold": 0.15
+  },
+  "versions": {
+    "python": "3.12.10",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  }
+}

@@ -1,0 +1,14 @@
+# Tested on Python 3.12 with BOTH of these stacks:
+#   pandas 2.2 / numpy 2.0 / scikit-learn 1.5 / imbalanced-learn 0.12 / streamlit 1.39 / plotly 5.24
+#   pandas 3.0 / numpy 2.4 / scikit-learn 1.8 / imbalanced-learn 0.14 / streamlit 1.66 / plotly 7.1
+# Python 3.10 - 3.12 is recommended on Windows.
+
+pandas==3.1.0
+numpy==2.5.4
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+plotly==7.1.0
+streamlit==1.66.1
+joblib==1.6.0
+tabulate==0.10.0

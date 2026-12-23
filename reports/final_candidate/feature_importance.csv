@@ -1,0 +1,159 @@
+feature,importance
+fault_Policy Holder,0.11344253387033654
+fault_Third Party,0.11084395159439431
+base_policy_Liability,0.0684626499925514
+policy_type_Sedan - Liability,0.05874894868557449
+vehicle_category_Sport,0.05164245811282744
+vehicle_category_Sedan,0.03598312049878073
+age,0.027211142953874858
+base_policy_All Perils,0.021898898813679162
+address_change_claim_2 to 3 years,0.019668623631000904
+base_policy_Collision,0.01948942753181078
+deductible,0.01837495736014536
+policy_type_Sedan - All Perils,0.017142275333639403
+deductible_to_price_ratio,0.014955274542460071
+address_change_claim_ord,0.013700166050310072
+past_number_of_claims_ord,0.012086316641513677
+address_change_claim_no change,0.012039519902510993
+policy_holder_age_mid,0.011989348284247501
+week_of_month_claimed,0.011534715040573679
+vehicle_age_years,0.011128055047227099
+policy_type_Sedan - Collision,0.010691726824408762
+week_of_month,0.010677130802760218
+number_of_supplements_ord,0.009948848441602395
+driver_rating,0.009626220509057466
+vehicle_price_mid,0.009318501073256394
+claim_delay_months,0.00719304670472605
+past_number_of_claims_none,0.0066859050483047385
+month_claimed_Nov,0.005847982976377003
+vehicle_price_more than 69000,0.005332216973715678
+day_of_week_Monday,0.005258214206613499
+make_Toyota,0.005217399188834546
+past_number_of_claims_more than 4,0.005010643747291586
+month_Nov,0.004822338668635697
+age_of_policy_holder_41 to 50,0.004785375724913546
+vehicle_price_20000 to 29000,0.004724176606339272
+day_of_week_claimed_Tuesday,0.00463342647269506
+policy_type_Sport - Collision,0.0046246560656134144
+day_of_week_claimed_Monday,0.004557235161883564
+age_of_policy_holder_36 to 40,0.004532430952938409
+day_of_week_Tuesday,0.004365489815970478
+age_of_vehicle_more than 7,0.004303958373893489
+vehicle_price_30000 to 39000,0.004229803818613701
+day_of_week_claimed_Friday,0.004208608336429111
+accident_on_weekend,0.004194949112691525
+month_claimed_Dec,0.004171392780392681
+number_of_supplements_more than 5,0.004159940293054359
+number_of_supplements_none,0.004006998300381383
+policy_type_Utility - All Perils,0.0039952078971250814
+day_of_week_claimed_Wednesday,0.003990968403446576
+make_Accura,0.003917690076184949
+past_number_of_claims_2 to 4,0.003853116999010436
+age_of_vehicle_7 years,0.0038118890256261893
+make_Honda,0.0037920622205774744
+past_number_of_claims_1,0.003785183304947738
+month_Dec,0.0037527805850686557
+age_of_policy_holder_31 to 35,0.003722147284343145
+month_claimed_Mar,0.003647133234091693
+day_of_week_Wednesday,0.0034768634591767046
+day_of_week_claimed_Thursday,0.003453244266049989
+day_of_week_Saturday,0.0034115429823857093
+month_Mar,0.003403423882914627
+month_Jul,0.0033829990430756275
+month_claimed_May,0.003375220837309524
+vehicle_category_Utility,0.0033517672139786194
+sex_Female,0.0033426706950908805
+make_Mazda,0.0033415348954866507
+day_of_week_Sunday,0.0032173515929446567
+marital_status_Married,0.0031812826830014116
+make_Pontiac,0.0031662068966170744
+marital_status_Single,0.003145961330348131
+sex_Male,0.003142209706828657
+police_report_filed_No,0.003112879029009703
+number_of_supplements_1 to 2,0.0030966500574527663
+age_of_vehicle_6 years,0.0030612864147677873
+police_report_filed_Yes,0.0030499208382054497
+make_VW,0.003044160528082437
+day_of_week_Friday,0.0028407428072843143
+day_of_week_Thursday,0.00283681383468167
+make_Chevrolet,0.0027578246773562625
+age_of_vehicle_4 years,0.002705068224674932
+number_of_cars_ord,0.002698706246819552
+month_Feb,0.002680939491797847
+month_Jan,0.002679278498254833
+number_of_supplements_3 to 5,0.0026349630123105893
+accident_area_Urban,0.002604083239883402
+accident_area_Rural,0.0025975400182918257
+month_May,0.002387316382602843
+month_Jun,0.0023632443550170917
+month_claimed_Feb,0.002313873097202028
+month_claimed_Apr,0.0022861196017382422
+number_of_cars_1 vehicle,0.0022786758228240706
+month_Aug,0.002262740414825367
+month_claimed_Jul,0.0022508437874684322
+age_of_policy_holder_51 to 65,0.0022494006118223484
+month_Oct,0.002202373964654992
+month_Apr,0.0021918584292974375
+month_claimed_Jan,0.0021904919912775177
+month_claimed_Aug,0.0021505933284295133
+month_claimed_Jun,0.00210970480800273
+month_claimed_Sep,0.002101383618248458
+make_Ford,0.002099448347011048
+month_Sep,0.00208811920791328
+age_of_vehicle_5 years,0.0020038841428868448
+address_change_claim_4 to 8 years,0.0019994739777388815
+month_claimed_Oct,0.0019234907722634812
+number_of_cars_2 vehicles,0.0017861313383251427
+vehicle_price_less than 20000,0.00150070394844572
+age_of_policy_holder_26 to 30,0.0014655615230665948
+number_of_cars_3 to 4,0.0012488003028428057
+vehicle_price_40000 to 59000,0.0011013603558504153
+age_of_policy_holder_over 65,0.0010572112121365928
+age_of_policy_holder_16 to 17,0.0010052080369339993
+agent_type_Internal,0.0009674184442722607
+agent_type_External,0.0009444576247536309
+age_of_policy_holder_21 to 25,0.0009317220478812743
+claim_on_weekend,0.0009016044055123706
+day_of_week_claimed_Saturday,0.000817712809553026
+days_policy_claim_ord,0.0008146478492077612
+days_policy_accident_ord,0.0008110964544116814
+age_of_vehicle_new,0.0007728848916475651
+make_Mercury,0.0006887289266231186
+days_policy_claim_15 to 30,0.0006852594585321133
+days_policy_claim_more than 30,0.0006783172839403257
+days_policy_accident_more than 30,0.0005709565805288848
+make_Saab,0.0005608720260822797
+days_policy_accident_none,0.0005303737147597912
+address_change_claim_1 year,0.0004584933964632559
+witness_present_No,0.00033351110829867513
+day_of_week_claimed_Sunday,0.0003273987018959391
+age_of_vehicle_2 years,0.0002816949052556664
+age_of_vehicle_3 years,0.00027703329015910225
+make_Dodge,0.00027358847312319433
+vehicle_price_60000 to 69000,0.00027320633564379066
+witness_present_Yes,0.00026354891103531284
+make_Saturn,0.00025593771205903405
+address_change_claim_under 6 months,0.00022129581961460463
+marital_status_Divorced,0.0001887801903710405
+days_policy_accident_8 to 15,0.00015721335789510338
+policy_type_Sport - All Perils,0.00015521679548164316
+days_policy_accident_15 to 30,0.00015385934086668466
+policy_type_Utility - Liability,0.0001414319115636456
+policy_type_Utility - Collision,0.00011306088081712161
+make_Nisson,7.860017748877502e-05
+age_of_policy_holder_18 to 20,7.624357266775211e-05
+marital_status_Widow,5.533394918614764e-05
+number_of_cars_5 to 8,4.6531959645627136e-05
+make_BMW,2.4671635550918938e-05
+days_policy_claim_8 to 15,9.689617020832217e-06
+days_policy_accident_1 to 7,5.414197198708561e-06
+make_Porche,1.8615608093651194e-06
+day_of_week_claimed_0,0.0
+policy_type_Sport - Liability,0.0
+month_claimed_0,0.0
+make_Mecedes,0.0
+make_Ferrari,0.0
+make_Lexus,0.0
+make_Jaguar,0.0
+days_policy_claim_none,0.0
+number_of_cars_more than 8,0.0

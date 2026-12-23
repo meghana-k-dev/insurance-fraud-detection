@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# dataset and trained models are not committed (licensing / size)
+data/*.csv
+data/*.bak
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.md
+reports/figures/
+!data/README.md
+!models/README.md
+!reports/README.md

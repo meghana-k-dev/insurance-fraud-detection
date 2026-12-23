@@ -1,0 +1,263 @@
+{
+  "model_features": [
+    "week_of_month",
+    "week_of_month_claimed",
+    "age",
+    "deductible",
+    "driver_rating",
+    "vehicle_price_mid",
+    "vehicle_age_years",
+    "policy_holder_age_mid",
+    "days_policy_accident_ord",
+    "days_policy_claim_ord",
+    "past_number_of_claims_ord",
+    "number_of_supplements_ord",
+    "address_change_claim_ord",
+    "number_of_cars_ord",
+    "claim_delay_months",
+    "accident_on_weekend",
+    "claim_on_weekend",
+    "deductible_to_price_ratio",
+    "month",
+    "day_of_week",
+    "make",
+    "accident_area",
+    "day_of_week_claimed",
+    "month_claimed",
+    "sex",
+    "marital_status",
+    "fault",
+    "policy_type",
+    "vehicle_category",
+    "base_policy",
+    "vehicle_price",
+    "days_policy_accident",
+    "days_policy_claim",
+    "past_number_of_claims",
+    "age_of_vehicle",
+    "age_of_policy_holder",
+    "police_report_filed",
+    "witness_present",
+    "agent_type",
+    "number_of_supplements",
+    "address_change_claim",
+    "number_of_cars"
+  ],
+  "numeric": {
+    "week_of_month": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "week_of_month_claimed": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "age": {
+      "min": 16.0,
+      "max": 80.0,
+      "median": 39.0
+    },
+    "deductible": {
+      "min": 300.0,
+      "max": 700.0,
+      "median": 400.0
+    },
+    "driver_rating": {
+      "min": 1.0,
+      "max": 4.0,
+      "median": 2.0
+    }
+  },
+  "categorical": {
+    "month": [
+      "Apr",
+      "Aug",
+      "Dec",
+      "Feb",
+      "Jan",
+      "Jul",
+      "Jun",
+      "Mar",
+      "May",
+      "Nov",
+      "Oct",
+      "Sep"
+    ],
+    "day_of_week": [
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Sunday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "make": [
+      "Accura",
+      "BMW",
+      "Chevrolet",
+      "Dodge",
+      "Ferrari",
+      "Ford",
+      "Honda",
+      "Jaguar",
+      "Lexus",
+      "Mazda",
+      "Mecedes",
+      "Mercury",
+      "Nisson",
+      "Pontiac",
+      "Porche",
+      "Saab",
+      "Saturn",
+      "Toyota",
+      "VW"
+    ],
+    "accident_area": [
+      "Rural",
+      "Urban"
+    ],
+    "day_of_week_claimed": [
+      "0",
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Sunday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "month_claimed": [
+      "0",
+      "Apr",
+      "Aug",
+      "Dec",
+      "Feb",
+      "Jan",
+      "Jul",
+      "Jun",
+      "Mar",
+      "May",
+      "Nov",
+      "Oct",
+      "Sep"
+    ],
+    "sex": [
+      "Female",
+      "Male"
+    ],
+    "marital_status": [
+      "Divorced",
+      "Married",
+      "Single",
+      "Widow"
+    ],
+    "fault": [
+      "Policy Holder",
+      "Third Party"
+    ],
+    "policy_type": [
+      "Sedan - All Perils",
+      "Sedan - Collision",
+      "Sedan - Liability",
+      "Sport - All Perils",
+      "Sport - Collision",
+      "Sport - Liability",
+      "Utility - All Perils",
+      "Utility - Collision",
+      "Utility - Liability"
+    ],
+    "vehicle_category": [
+      "Sedan",
+      "Sport",
+      "Utility"
+    ],
+    "base_policy": [
+      "All Perils",
+      "Collision",
+      "Liability"
+    ],
+    "vehicle_price": [
+      "20000 to 29000",
+      "30000 to 39000",
+      "40000 to 59000",
+      "60000 to 69000",
+      "less than 20000",
+      "more than 69000"
+    ],
+    "days_policy_accident": [
+      "1 to 7",
+      "15 to 30",
+      "8 to 15",
+      "more than 30",
+      "none"
+    ],
+    "days_policy_claim": [
+      "15 to 30",
+      "8 to 15",
+      "more than 30",
+      "none"
+    ],
+    "past_number_of_claims": [
+      "1",
+      "2 to 4",
+      "more than 4",
+      "none"
+    ],
+    "age_of_vehicle": [
+      "2 years",
+      "3 years",
+      "4 years",
+      "5 years",
+      "6 years",
+      "7 years",
+      "more than 7",
+      "new"
+    ],
+    "age_of_policy_holder": [
+      "16 to 17",
+      "18 to 20",
+      "21 to 25",
+      "26 to 30",
+      "31 to 35",
+      "36 to 40",
+      "41 to 50",
+      "51 to 65",
+      "over 65"
+    ],
+    "police_report_filed": [
+      "No",
+      "Yes"
+    ],
+    "witness_present": [
+      "No",
+      "Yes"
+    ],
+    "agent_type": [
+      "External",
+      "Internal"
+    ],
+    "number_of_supplements": [
+      "1 to 2",
+      "3 to 5",
+      "more than 5",
+      "none"
+    ],
+    "address_change_claim": [
+      "1 year",
+      "2 to 3 years",
+      "4 to 8 years",
+      "no change",
+      "under 6 months"
+    ],
+    "number_of_cars": [
+      "1 vehicle",
+      "2 vehicles",
+      "3 to 4",
+      "5 to 8",
+      "more than 8"
+    ]
+  }
+}
